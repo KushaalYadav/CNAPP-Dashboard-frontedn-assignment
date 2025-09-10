@@ -1,0 +1,65 @@
+/* src/index.css */
+/* import Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light bluish page background to match screenshot */
+:root {
+  --page-bg: #eef4fb;
+  /* pale bluish/gray */
+  --card-bg: #ffffff;
+  --card-radius: 1rem;
+  /* rounded-2xl */
+  --muted: #6b7280;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--page-bg);
+  font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #111827;
+}
+
+/* Slightly larger default container padding for the page */
+.container-max {
+  max-width: 1200px;
+  /* similar to max-w-7xl but slightly tuned */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* subtle card shadow — use with Tailwind arbitrary shadow if you prefer */
+.card-surface {
+  /* fallback */
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+}
+
+/* helper for the empty add-widget placeholder card */
+.add-placeholder {
+  border: 1px dashed rgba(99, 102, 241, 0.25);
+  /* subtle indigo dashed border */
+  background: white;
+  height: 160px;
+  border-radius: var(--card-radius);
+  transition: all 0.2s ease;
+}
+
+.add-placeholder:hover {
+  border-color: rgba(79, 70, 229, 0.6);
+  /* indigo-600 hover */
+  background: #f9fafb;
+}

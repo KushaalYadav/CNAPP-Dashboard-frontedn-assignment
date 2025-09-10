@@ -1,0 +1,38 @@
+{
+  "kpis": [
+    { "id": "k-1", "label": "Sessions", "value": "12.3k" },
+    { "id": "k-2", "label": "Bounce", "value": "23%" },
+    { "id": "k-3", "label": "Conversion", "value": "4.5%" }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Executive Summary",
+      "widgets": [
+        { "id": "w-1", "name": "Total Users", "text": "8,542 active users", "type": "text" },
+        { "id": "w-2", "name": "New Signups", "text": "1,024 in last 7 days", "type": "text" }
+      ]
+    },
+    {
+      "id": "cat-2",
+      "name": "Security",
+      "widgets": [
+        { "id": "w-3", "name": "Top Risks", "text": "3 critical risks pending", "type": "text" }
+      ]
+    },
+    {
+      "id": "cat-3",
+      "name": "Performance",
+      "widgets": [
+        { "id": "w-4", "name": "Load Time", "text": "Avg 1.2s", "type": "text" }
+      ]
+    }
+  ],
+  "recentActivity": [
+    { "id": "a-1", "title": "User John upgraded plan", "time": "2h ago" },
+    { "id": "a-2", "title": "Backup completed", "time": "4h ago" },
+    { "id": "a-3", "title": "Deploy: v1.12.0", "time": "6h ago" },
+    { "id": "a-4", "title": "New signup: alice@mail", "time": "8h ago" },
+    { "id": "a-5", "title": "Alert: High CPU (host-12)", "time": "1d ago" }
+  ]
+}
